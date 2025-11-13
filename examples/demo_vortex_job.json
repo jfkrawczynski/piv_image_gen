@@ -1,0 +1,48 @@
+{
+  "Options": {
+    "NumberOfDigits": 3,
+    "SimulateNoise": true,
+    "SimulateBeam": true
+  },
+  "ProjectRepository": "./output",
+  "CaseName": "piv_benchmark",
+  "SetType": "vortex",
+  "Sets": {
+    "Start": 1,
+    "End": 1,
+    "ImagesPerSet": 1
+  },
+  "Parameters": {
+    "StartTime": 0,
+    "EndTime": 0,
+    "Image": {
+      "Extension": ".tiff",
+      "Class": "uint16",
+      "Height": 400,
+      "Width": 600,
+      "MeanNoise": 0.01,
+      "StdNoise": 0.05,
+      "BackgroundNoise": 0.02
+    },
+    "Particle": {
+      "Concentration": 0.02,
+      "sigmaPSF": 0.8,
+      "sigmaPSFstd": 0.0
+    },
+    "laser": {
+      "std": 0.25
+    },
+    "Flow": {
+      "Type": "vortex",
+      "CoreRadius": null,
+      "VortexRadius": null,
+      "PeakVelocity": 5,
+      "PropagationVelocity": 0,
+      "Angle": 0,
+      "Position": {
+        "X": 0.5,
+        "Y": 0.5
+      }
+    }
+  }
+}
