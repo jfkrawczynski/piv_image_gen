@@ -23,15 +23,18 @@ examples/
 README.md
 ```
 
-| **Main features:**
-|   - Synthetic particle image generation for flow benchmarking.
-|   - Three analytical flow types:
-|       - **Vortex flow (Lamb-Oseen)**: rotating vortex pair.
-|       - **Shear flow**: linear velocity gradient.
-|       - **Potential cylinder flow**: inviscid flow around a circular cylinder.
-|   - Configurable particle concentration (PPP), image size, noise level, and illumination profile.
-|   - Output as `.tif` or `.png` images.
-|   - Supports reproducible configuration via `.json` jobfiles.
+**Main features:**
+
+- Synthetic particle image generation for flow benchmarking.
+- Three analytical flow types:
+    
+    - **Vortex flow (Lamb-Oseen)**: rotating vortex pair.
+    - **Shear flow**: linear velocity gradient.
+    - **Potential cylinder flow**: inviscid flow around a circular cylinder.
+    
+- Configurable particle concentration (PPP), image size, noise level, and illumination profile.
+- Output as `.tif` or `.png` images.
+- Supports reproducible configuration via `.json` jobfiles.
 
 ---
 
